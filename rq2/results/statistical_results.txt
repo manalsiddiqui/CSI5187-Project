@@ -1,0 +1,20 @@
+RQ2 STATISTICAL ANALYSIS
+==================================================
+Functions: 10
+Generations: 150
+Prompt orders: 5
+Functions with varying outcomes: 2
+Observed statistic: 200
+Exact permutations: 400
+Extreme permutations: 180
+Exact p-value: 9/20
+Decimal p-value: 0.45
+Significance threshold: 0.05
+Decision: Fail to reject null hypothesis
+
+PASS@1 BY ORDER
+O1_original 22/30 73.33%
+O2_signature_first 24/30 80.00%
+O3_few_shot_first 22/30 73.33%
+O4_packages_first 20/30 66.67%
+O5_cot_first 22/30 73.33%

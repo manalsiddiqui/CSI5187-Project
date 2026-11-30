@@ -1,0 +1,1343 @@
+[1/150] _dictsum O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[2/150] parser_flags O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[3/150] _replace_url_args O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[4/150] parser_flags O5_cot_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_parser_flags _______________________________
+
+    def test_parser_flags():
+        """
+        Check the corretness of parser_flags
+        """
+>       assert parser_flags(argparse.ArgumentParser()) == '-h --help'
+E       AssertionError: assert '--help -h' == '-h --help'
+E         
+E         - -h --help
+E         + --help -h
+
+test_task.py:38: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test_parser_flags - AssertionError: assert '--help -h' =...
+1 failed in 0.02s
+
+  Errors: 
+[5/150] _legacy_mergeOrderings O1_original Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 687, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[6/150] _dictsum O1_original Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[7/150] parser_flags O4_packages_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_parser_flags _______________________________
+
+    def test_parser_flags():
+        """
+        Check the corretness of parser_flags
+        """
+>       assert parser_flags(argparse.ArgumentParser()) == '-h --help'
+E       AssertionError: assert '--help -h' == '-h --help'
+E         
+E         - -h --help
+E         + --help -h
+
+test_task.py:29: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test_parser_flags - AssertionError: assert '--help -h' =...
+1 failed in 0.02s
+
+  Errors: 
+[8/150] is_none_string O4_packages_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[9/150] is_none_string O4_packages_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[10/150] is_none_string O3_few_shot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[11/150] _dictsum O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[12/150] _legacy_mergeOrderings O4_packages_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 704, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[13/150] plus_or_dot O1_original Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[14/150] is_valid O3_few_shot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[15/150] base_config O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[16/150] is_none_string O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.00s
+
+  Errors: 
+[17/150] parser_flags O4_packages_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_parser_flags _______________________________
+
+    def test_parser_flags():
+        """
+        Check the corretness of parser_flags
+        """
+>       assert parser_flags(argparse.ArgumentParser()) == '-h --help'
+E       AssertionError: assert '--help -h' == '-h --help'
+E         
+E         - -h --help
+E         + --help -h
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test_parser_flags - AssertionError: assert '--help -h' =...
+1 failed in 0.02s
+
+  Errors: 
+[18/150] unit_of_work O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[19/150] _legacy_mergeOrderings O3_few_shot_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 687, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[20/150] is_none_string O1_original Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[21/150] _replace_url_args O5_cot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[22/150] parser_flags O5_cot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[23/150] _dictsum O5_cot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[24/150] parser_flags O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[25/150] parser_flags O3_few_shot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[26/150] is_valid O1_original Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[27/150] plus_or_dot O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[28/150] _replace_register O3_few_shot_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:39: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[29/150] parser_flags O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[30/150] base_config O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[31/150] _dictsum O1_original Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[32/150] _dictsum O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[33/150] is_none_string O5_cot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[34/150] is_valid O4_packages_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[35/150] is_valid O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[36/150] _replace_url_args O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[37/150] _replace_url_args O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[38/150] _legacy_mergeOrderings O4_packages_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 693, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[39/150] _replace_url_args O4_packages_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[40/150] _dictsum O3_few_shot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[41/150] _legacy_mergeOrderings O3_few_shot_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 691, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[42/150] base_config O4_packages_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[43/150] base_config O1_original Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[44/150] unit_of_work O1_original Run: 2
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 109, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/evaluation/test_task.py", line 86, in decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+
+[45/150] base_config O5_cot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[46/150] _legacy_mergeOrderings O5_cot_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 692, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[47/150] _replace_register O2_signature_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3, 1: 1} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Left contains 1 more item:
+E         {1: 1}
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[48/150] is_valid O4_packages_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[49/150] base_config O3_few_shot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[50/150] _dictsum O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[51/150] parser_flags O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[52/150] base_config O3_few_shot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[53/150] _legacy_mergeOrderings O1_original Run: 2
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 686, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[54/150] is_none_string O3_few_shot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[55/150] _replace_url_args O4_packages_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[56/150] plus_or_dot O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[57/150] unit_of_work O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[58/150] unit_of_work O4_packages_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 99, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/evaluation/test_task.py", line 77, in decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+
+[59/150] _dictsum O4_packages_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[60/150] _replace_register O3_few_shot_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[61/150] plus_or_dot O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[62/150] _replace_register O3_few_shot_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[63/150] plus_or_dot O5_cot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[64/150] is_valid O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[65/150] is_none_string O4_packages_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[66/150] is_valid O5_cot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[67/150] _dictsum O5_cot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[68/150] _legacy_mergeOrderings O3_few_shot_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 686, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[69/150] is_valid O1_original Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[70/150] _legacy_mergeOrderings O2_signature_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 688, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[71/150] is_none_string O1_original Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[72/150] base_config O5_cot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[73/150] unit_of_work O3_few_shot_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 93, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/evaluation/test_task.py", line 72, in _decorator
+    wrapper.__name__ = getattr(func, '__name__', 'wrapper')
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+
+[74/150] plus_or_dot O4_packages_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[75/150] is_none_string O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[76/150] is_valid O3_few_shot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[77/150] _replace_url_args O3_few_shot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[78/150] _replace_register O1_original Run: 3
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:43: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[79/150] parser_flags O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[80/150] base_config O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[81/150] _replace_url_args O1_original Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[82/150] parser_flags O1_original Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[83/150] base_config O4_packages_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[84/150] _replace_url_args O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[85/150] _legacy_mergeOrderings O5_cot_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 692, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[86/150] base_config O4_packages_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[87/150] _replace_url_args O5_cot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[88/150] unit_of_work O5_cot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[89/150] _legacy_mergeOrderings O4_packages_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 686, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[90/150] _replace_url_args O1_original Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[91/150] is_valid O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[92/150] base_config O1_original Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[93/150] unit_of_work O4_packages_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 131, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[94/150] _dictsum O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[95/150] _replace_register O1_original Run: 2
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[96/150] _legacy_mergeOrderings O2_signature_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 698, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[97/150] _legacy_mergeOrderings O2_signature_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 686, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[98/150] is_none_string O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.00s
+
+  Errors: 
+[99/150] is_valid O5_cot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[100/150] plus_or_dot O4_packages_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[101/150] _replace_url_args O3_few_shot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[102/150] unit_of_work O1_original Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 128, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[103/150] _dictsum O3_few_shot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[104/150] _replace_register O5_cot_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:40: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[105/150] base_config O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[106/150] plus_or_dot O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[107/150] parser_flags O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[108/150] is_none_string O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[109/150] _legacy_mergeOrderings O1_original Run: 3
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 687, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[110/150] is_none_string O5_cot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[111/150] is_valid O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[112/150] _replace_register O1_original Run: 1
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[113/150] plus_or_dot O5_cot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[114/150] _replace_register O2_signature_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3, 1: 1} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Left contains 1 more item:
+E         {1: 1}
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:40: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[115/150] plus_or_dot O4_packages_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[116/150] plus_or_dot O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[117/150] parser_flags O1_original Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[118/150] parser_flags O3_few_shot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[119/150] unit_of_work O5_cot_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 105, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/evaluation/test_task.py", line 81, in _decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+
+[120/150] unit_of_work O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[121/150] is_valid O4_packages_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[122/150] is_none_string O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[123/150] _replace_register O4_packages_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+        assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+        assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 2, 'reg2') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+        assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 3, 'reg3') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg2') == {'reg1': 2, 'reg3': 3}
+E       AssertionError: assert {'reg1': 1, '... 2, 'reg3': 3} == {'reg1': 2, 'reg3': 3}
+E         
+E         Omitting 1 identical items, use -vv to show
+E         Differing items:
+E         {'reg1': 1} != {'reg1': 2}
+E         Left contains 1 more item:
+E         {'reg2': 2}
+E         Use -v to get more diff
+
+test_task.py:45: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg1':...
+1 failed in 0.02s
+
+  Errors: 
+[124/150] _legacy_mergeOrderings O5_cot_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 690, in <module>
+    raise Exception("Result not True!!!")
+Exception: Result not True!!!
+
+[125/150] unit_of_work O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[126/150] base_config O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[127/150] base_config O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[128/150] plus_or_dot O1_original Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[129/150] _dictsum O4_packages_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[130/150] _replace_url_args O4_packages_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[131/150] _replace_register O4_packages_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:53: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[132/150] _replace_url_args O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[133/150] _replace_register O2_signature_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3, 1: 1} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Left contains 1 more item:
+E         {1: 1}
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:31: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[134/150] is_valid O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[135/150] parser_flags O4_packages_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[136/150] _replace_register O5_cot_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[137/150] _replace_register O4_packages_first Run: 2
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:45: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[138/150] unit_of_work O3_few_shot_first Run: 3
+  Status: failed
+  Correct: 0
+  Test output: 
+  Errors: Traceback (most recent call last):
+  File "/evaluation/test_task.py", line 108, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/evaluation/test_task.py", line 83, in _decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+
+[139/150] plus_or_dot O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[140/150] plus_or_dot O3_few_shot_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[141/150] _replace_url_args O2_signature_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[142/150] unit_of_work O3_few_shot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[143/150] is_valid O2_signature_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[144/150] unit_of_work O4_packages_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[145/150] is_none_string O2_signature_first Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[146/150] _replace_register O5_cot_first Run: 1
+  Status: failed
+  Correct: 0
+  Test output: F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """
+        Check the corretness of _replace_register
+        """
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:38: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+
+  Errors: 
+[147/150] _dictsum O1_original Run: 3
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[148/150] _dictsum O4_packages_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: .                                                                        [100%]
+1 passed in 0.01s
+
+  Errors: 
+[149/150] plus_or_dot O3_few_shot_first Run: 1
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+[150/150] unit_of_work O5_cot_first Run: 2
+  Status: passed
+  Correct: 1
+  Test output: 
+  Errors: 
+
+EVALUATION SUMMARY
+passed : 110
+failed : 40
+
+Saved to: /workspaces/CSI5187-Project/rq2/results/pilot_evaluation.csv

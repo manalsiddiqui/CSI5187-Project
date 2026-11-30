@@ -1,0 +1,738 @@
+task_id,function_name,order_id,repetition,model,status,correct,execution_time,stdout,stderr
+62ece4982e6aefcf4aabbd61,_dictsum,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.587,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.504,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd62,_replace_url_args,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.474,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O5_cot_first,3,openai/gpt-oss-120b,failed,0,0.504,"F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_parser_flags _______________________________
+
+    def test_parser_flags():
+        """"""
+        Check the corretness of parser_flags
+        """"""
+>       assert parser_flags(argparse.ArgumentParser()) == '-h --help'
+E       AssertionError: assert '--help -h' == '-h --help'
+E         
+E         - -h --help
+E         + --help -h
+
+test_task.py:38: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test_parser_flags - AssertionError: assert '--help -h' =...
+1 failed in 0.02s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O1_original,1,openai/gpt-oss-120b,failed,0,0.288,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 687, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd61,_dictsum,O1_original,2,openai/gpt-oss-120b,passed,1,0.498,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O4_packages_first,2,openai/gpt-oss-120b,failed,0,0.522,"F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_parser_flags _______________________________
+
+    def test_parser_flags():
+        """"""
+        Check the corretness of parser_flags
+        """"""
+>       assert parser_flags(argparse.ArgumentParser()) == '-h --help'
+E       AssertionError: assert '--help -h' == '-h --help'
+E         
+E         - -h --help
+E         + --help -h
+
+test_task.py:29: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test_parser_flags - AssertionError: assert '--help -h' =...
+1 failed in 0.02s
+",
+62ece4982e6aefcf4aabbd63,is_none_string,O4_packages_first,1,openai/gpt-oss-120b,passed,1,0.505,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd63,is_none_string,O4_packages_first,2,openai/gpt-oss-120b,passed,1,0.608,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd63,is_none_string,O3_few_shot_first,3,openai/gpt-oss-120b,passed,1,0.502,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd61,_dictsum,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.468,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O4_packages_first,2,openai/gpt-oss-120b,failed,0,0.28,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 704, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b87d24d292efb640a5566d,plus_or_dot,O1_original,1,openai/gpt-oss-120b,passed,1,0.312,,
+62b45e135108cfac7f2109f4,is_valid,O3_few_shot_first,1,openai/gpt-oss-120b,passed,1,0.286,,
+62b86729b4d922cb0e688c2f,base_config,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.273,,
+62ece4982e6aefcf4aabbd63,is_none_string,O1_original,3,openai/gpt-oss-120b,passed,1,0.48,".                                                                        [100%]
+1 passed in 0.00s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O4_packages_first,3,openai/gpt-oss-120b,failed,0,0.481,"F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_parser_flags _______________________________
+
+    def test_parser_flags():
+        """"""
+        Check the corretness of parser_flags
+        """"""
+>       assert parser_flags(argparse.ArgumentParser()) == '-h --help'
+E       AssertionError: assert '--help -h' == '-h --help'
+E         
+E         - -h --help
+E         + --help -h
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test_parser_flags - AssertionError: assert '--help -h' =...
+1 failed in 0.02s
+",
+62e60e49d76274f8a4026d25,unit_of_work,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.277,,
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O3_few_shot_first,3,openai/gpt-oss-120b,failed,0,0.294,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 687, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd63,is_none_string,O1_original,1,openai/gpt-oss-120b,passed,1,0.573,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd62,_replace_url_args,O5_cot_first,3,openai/gpt-oss-120b,passed,1,0.581,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O5_cot_first,1,openai/gpt-oss-120b,passed,1,0.471,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd61,_dictsum,O5_cot_first,1,openai/gpt-oss-120b,passed,1,0.485,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.475,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O3_few_shot_first,3,openai/gpt-oss-120b,passed,1,0.485,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b45e135108cfac7f2109f4,is_valid,O1_original,2,openai/gpt-oss-120b,passed,1,0.28,,
+62b87d24d292efb640a5566d,plus_or_dot,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.299,,
+62ece4982e6aefcf4aabbd69,_replace_register,O3_few_shot_first,3,openai/gpt-oss-120b,failed,0,0.491,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:39: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.472,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b86729b4d922cb0e688c2f,base_config,O1_original,3,openai/gpt-oss-120b,passed,1,0.284,,
+62ece4982e6aefcf4aabbd61,_dictsum,O1_original,1,openai/gpt-oss-120b,passed,1,0.473,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd61,_dictsum,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.539,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd63,is_none_string,O5_cot_first,1,openai/gpt-oss-120b,passed,1,0.596,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b45e135108cfac7f2109f4,is_valid,O4_packages_first,3,openai/gpt-oss-120b,passed,1,0.315,,
+62b45e135108cfac7f2109f4,is_valid,O1_original,3,openai/gpt-oss-120b,passed,1,0.305,,
+62ece4982e6aefcf4aabbd62,_replace_url_args,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.471,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd62,_replace_url_args,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.471,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O4_packages_first,3,openai/gpt-oss-120b,failed,0,0.279,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 693, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd62,_replace_url_args,O4_packages_first,3,openai/gpt-oss-120b,passed,1,0.47,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd61,_dictsum,O3_few_shot_first,1,openai/gpt-oss-120b,passed,1,0.48,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O3_few_shot_first,1,openai/gpt-oss-120b,failed,0,0.281,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 691, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b86729b4d922cb0e688c2f,base_config,O4_packages_first,3,openai/gpt-oss-120b,passed,1,0.269,,
+62b86729b4d922cb0e688c2f,base_config,O1_original,2,openai/gpt-oss-120b,passed,1,0.279,,
+62e60e49d76274f8a4026d25,unit_of_work,O1_original,2,openai/gpt-oss-120b,failed,0,0.279,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 109, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/evaluation/test_task.py"", line 86, in decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+"
+62b86729b4d922cb0e688c2f,base_config,O5_cot_first,3,openai/gpt-oss-120b,passed,1,0.28,,
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O5_cot_first,2,openai/gpt-oss-120b,failed,0,0.359,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 692, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd69,_replace_register,O2_signature_first,2,openai/gpt-oss-120b,failed,0,0.569,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3, 1: 1} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Left contains 1 more item:
+E         {1: 1}
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b45e135108cfac7f2109f4,is_valid,O4_packages_first,2,openai/gpt-oss-120b,passed,1,0.308,,
+62b86729b4d922cb0e688c2f,base_config,O3_few_shot_first,3,openai/gpt-oss-120b,passed,1,0.272,,
+62ece4982e6aefcf4aabbd61,_dictsum,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.469,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O1_original,3,openai/gpt-oss-120b,passed,1,0.496,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b86729b4d922cb0e688c2f,base_config,O3_few_shot_first,1,openai/gpt-oss-120b,passed,1,0.267,,
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O1_original,2,openai/gpt-oss-120b,failed,0,0.275,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 686, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd63,is_none_string,O3_few_shot_first,1,openai/gpt-oss-120b,passed,1,0.479,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd62,_replace_url_args,O4_packages_first,2,openai/gpt-oss-120b,passed,1,0.467,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b87d24d292efb640a5566d,plus_or_dot,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.3,,
+62e60e49d76274f8a4026d25,unit_of_work,O1_original,3,openai/gpt-oss-120b,passed,1,0.31,,
+62e60e49d76274f8a4026d25,unit_of_work,O4_packages_first,2,openai/gpt-oss-120b,failed,0,0.276,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 99, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/evaluation/test_task.py"", line 77, in decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+"
+62ece4982e6aefcf4aabbd61,_dictsum,O4_packages_first,1,openai/gpt-oss-120b,passed,1,0.482,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O3_few_shot_first,1,openai/gpt-oss-120b,failed,0,0.531,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b87d24d292efb640a5566d,plus_or_dot,O1_original,3,openai/gpt-oss-120b,passed,1,0.421,,
+62ece4982e6aefcf4aabbd69,_replace_register,O3_few_shot_first,2,openai/gpt-oss-120b,failed,0,0.544,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b87d24d292efb640a5566d,plus_or_dot,O5_cot_first,3,openai/gpt-oss-120b,passed,1,0.297,,
+62b45e135108cfac7f2109f4,is_valid,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.272,,
+62ece4982e6aefcf4aabbd63,is_none_string,O4_packages_first,3,openai/gpt-oss-120b,passed,1,0.474,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b45e135108cfac7f2109f4,is_valid,O5_cot_first,3,openai/gpt-oss-120b,passed,1,0.276,,
+62ece4982e6aefcf4aabbd61,_dictsum,O5_cot_first,3,openai/gpt-oss-120b,passed,1,0.49,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O3_few_shot_first,2,openai/gpt-oss-120b,failed,0,0.285,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 686, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b45e135108cfac7f2109f4,is_valid,O1_original,1,openai/gpt-oss-120b,passed,1,0.278,,
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O2_signature_first,1,openai/gpt-oss-120b,failed,0,0.281,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 688, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd63,is_none_string,O1_original,2,openai/gpt-oss-120b,passed,1,0.478,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b86729b4d922cb0e688c2f,base_config,O5_cot_first,1,openai/gpt-oss-120b,passed,1,0.309,,
+62e60e49d76274f8a4026d25,unit_of_work,O3_few_shot_first,1,openai/gpt-oss-120b,failed,0,0.354,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 93, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/evaluation/test_task.py"", line 72, in _decorator
+    wrapper.__name__ = getattr(func, '__name__', 'wrapper')
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+"
+62b87d24d292efb640a5566d,plus_or_dot,O4_packages_first,1,openai/gpt-oss-120b,passed,1,0.366,,
+62ece4982e6aefcf4aabbd63,is_none_string,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.465,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b45e135108cfac7f2109f4,is_valid,O3_few_shot_first,3,openai/gpt-oss-120b,passed,1,0.313,,
+62ece4982e6aefcf4aabbd62,_replace_url_args,O3_few_shot_first,1,openai/gpt-oss-120b,passed,1,0.486,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O1_original,3,openai/gpt-oss-120b,failed,0,0.505,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:43: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.468,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b86729b4d922cb0e688c2f,base_config,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.264,,
+62ece4982e6aefcf4aabbd62,_replace_url_args,O1_original,2,openai/gpt-oss-120b,passed,1,0.48,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O1_original,1,openai/gpt-oss-120b,passed,1,0.472,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b86729b4d922cb0e688c2f,base_config,O4_packages_first,2,openai/gpt-oss-120b,passed,1,0.278,,
+62ece4982e6aefcf4aabbd62,_replace_url_args,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.484,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O5_cot_first,1,openai/gpt-oss-120b,failed,0,0.305,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 692, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b86729b4d922cb0e688c2f,base_config,O4_packages_first,1,openai/gpt-oss-120b,passed,1,0.272,,
+62ece4982e6aefcf4aabbd62,_replace_url_args,O5_cot_first,1,openai/gpt-oss-120b,passed,1,0.544,".                                                                        [100%]
+1 passed in 0.01s
+",
+62e60e49d76274f8a4026d25,unit_of_work,O5_cot_first,3,openai/gpt-oss-120b,passed,1,0.315,,
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O4_packages_first,1,openai/gpt-oss-120b,failed,0,0.304,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 686, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd62,_replace_url_args,O1_original,1,openai/gpt-oss-120b,passed,1,0.51,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b45e135108cfac7f2109f4,is_valid,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.308,,
+62b86729b4d922cb0e688c2f,base_config,O1_original,1,openai/gpt-oss-120b,passed,1,0.267,,
+62e60e49d76274f8a4026d25,unit_of_work,O4_packages_first,1,openai/gpt-oss-120b,failed,0,0.28,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 131, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd61,_dictsum,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.471,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O1_original,2,openai/gpt-oss-120b,failed,0,0.493,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O2_signature_first,2,openai/gpt-oss-120b,failed,0,0.275,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 698, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O2_signature_first,3,openai/gpt-oss-120b,failed,0,0.291,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 686, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd63,is_none_string,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.459,".                                                                        [100%]
+1 passed in 0.00s
+",
+62b45e135108cfac7f2109f4,is_valid,O5_cot_first,1,openai/gpt-oss-120b,passed,1,0.356,,
+62b87d24d292efb640a5566d,plus_or_dot,O4_packages_first,2,openai/gpt-oss-120b,passed,1,0.365,,
+62ece4982e6aefcf4aabbd62,_replace_url_args,O3_few_shot_first,3,openai/gpt-oss-120b,passed,1,0.462,".                                                                        [100%]
+1 passed in 0.01s
+",
+62e60e49d76274f8a4026d25,unit_of_work,O1_original,1,openai/gpt-oss-120b,failed,0,0.294,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 128, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd61,_dictsum,O3_few_shot_first,3,openai/gpt-oss-120b,passed,1,0.467,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O5_cot_first,2,openai/gpt-oss-120b,failed,0,0.519,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:40: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b86729b4d922cb0e688c2f,base_config,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.296,,
+62b87d24d292efb640a5566d,plus_or_dot,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.331,,
+62ece4982e6aefcf4aabbd65,parser_flags,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.484,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd63,is_none_string,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.525,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O1_original,3,openai/gpt-oss-120b,failed,0,0.29,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 687, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd63,is_none_string,O5_cot_first,3,openai/gpt-oss-120b,passed,1,0.521,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b45e135108cfac7f2109f4,is_valid,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.281,,
+62ece4982e6aefcf4aabbd69,_replace_register,O1_original,1,openai/gpt-oss-120b,failed,0,0.508,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b87d24d292efb640a5566d,plus_or_dot,O5_cot_first,1,openai/gpt-oss-120b,passed,1,0.352,,
+62ece4982e6aefcf4aabbd69,_replace_register,O2_signature_first,1,openai/gpt-oss-120b,failed,0,0.576,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3, 1: 1} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Left contains 1 more item:
+E         {1: 1}
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:40: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b87d24d292efb640a5566d,plus_or_dot,O4_packages_first,3,openai/gpt-oss-120b,passed,1,0.314,,
+62b87d24d292efb640a5566d,plus_or_dot,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.299,,
+62ece4982e6aefcf4aabbd65,parser_flags,O1_original,2,openai/gpt-oss-120b,passed,1,0.48,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O3_few_shot_first,1,openai/gpt-oss-120b,passed,1,0.514,".                                                                        [100%]
+1 passed in 0.01s
+",
+62e60e49d76274f8a4026d25,unit_of_work,O5_cot_first,1,openai/gpt-oss-120b,failed,0,0.298,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 105, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/evaluation/test_task.py"", line 81, in _decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+"
+62e60e49d76274f8a4026d25,unit_of_work,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.282,,
+62b45e135108cfac7f2109f4,is_valid,O4_packages_first,1,openai/gpt-oss-120b,passed,1,0.3,,
+62ece4982e6aefcf4aabbd63,is_none_string,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.472,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O4_packages_first,1,openai/gpt-oss-120b,failed,0,0.488,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+        assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+        assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 2, 'reg2') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+        assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 3, 'reg3') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg2') == {'reg1': 2, 'reg3': 3}
+E       AssertionError: assert {'reg1': 1, '... 2, 'reg3': 3} == {'reg1': 2, 'reg3': 3}
+E         
+E         Omitting 1 identical items, use -vv to show
+E         Differing items:
+E         {'reg1': 1} != {'reg1': 2}
+E         Left contains 1 more item:
+E         {'reg2': 2}
+E         Use -v to get more diff
+
+test_task.py:45: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg1':...
+1 failed in 0.02s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O5_cot_first,3,openai/gpt-oss-120b,failed,0,0.326,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 690, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62e60e49d76274f8a4026d25,unit_of_work,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.327,,
+62b86729b4d922cb0e688c2f,base_config,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.328,,
+62b86729b4d922cb0e688c2f,base_config,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.259,,
+62b87d24d292efb640a5566d,plus_or_dot,O1_original,2,openai/gpt-oss-120b,passed,1,0.295,,
+62ece4982e6aefcf4aabbd61,_dictsum,O4_packages_first,3,openai/gpt-oss-120b,passed,1,0.476,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd62,_replace_url_args,O4_packages_first,1,openai/gpt-oss-120b,passed,1,0.478,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O4_packages_first,3,openai/gpt-oss-120b,failed,0,0.496,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:53: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62ece4982e6aefcf4aabbd62,_replace_url_args,O1_original,3,openai/gpt-oss-120b,passed,1,0.51,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O2_signature_first,3,openai/gpt-oss-120b,failed,0,0.521,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3, 1: 1} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Left contains 1 more item:
+E         {1: 1}
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:31: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b45e135108cfac7f2109f4,is_valid,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.275,,
+62ece4982e6aefcf4aabbd65,parser_flags,O4_packages_first,1,openai/gpt-oss-120b,passed,1,0.477,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O5_cot_first,3,openai/gpt-oss-120b,failed,0,0.514,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O4_packages_first,2,openai/gpt-oss-120b,failed,0,0.497,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:45: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62e60e49d76274f8a4026d25,unit_of_work,O3_few_shot_first,3,openai/gpt-oss-120b,failed,0,0.316,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 108, in <module>
+    @unit_of_work(timeout=100)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/evaluation/test_task.py"", line 83, in _decorator
+    wrapper.__name__ = func.__name__
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'wrapper' where it is not associated with a value
+"
+62b87d24d292efb640a5566d,plus_or_dot,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.391,,
+62b87d24d292efb640a5566d,plus_or_dot,O3_few_shot_first,3,openai/gpt-oss-120b,passed,1,0.344,,
+62ece4982e6aefcf4aabbd62,_replace_url_args,O2_signature_first,1,openai/gpt-oss-120b,passed,1,0.488,".                                                                        [100%]
+1 passed in 0.01s
+",
+62e60e49d76274f8a4026d25,unit_of_work,O3_few_shot_first,2,openai/gpt-oss-120b,passed,1,0.303,,
+62b45e135108cfac7f2109f4,is_valid,O2_signature_first,2,openai/gpt-oss-120b,passed,1,0.282,,
+62e60e49d76274f8a4026d25,unit_of_work,O4_packages_first,3,openai/gpt-oss-120b,passed,1,0.283,,
+62ece4982e6aefcf4aabbd63,is_none_string,O2_signature_first,3,openai/gpt-oss-120b,passed,1,0.46,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd69,_replace_register,O5_cot_first,1,openai/gpt-oss-120b,failed,0,0.525,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:38: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62ece4982e6aefcf4aabbd61,_dictsum,O1_original,3,openai/gpt-oss-120b,passed,1,0.493,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd61,_dictsum,O4_packages_first,2,openai/gpt-oss-120b,passed,1,0.466,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b87d24d292efb640a5566d,plus_or_dot,O3_few_shot_first,1,openai/gpt-oss-120b,passed,1,0.328,,
+62e60e49d76274f8a4026d25,unit_of_work,O5_cot_first,2,openai/gpt-oss-120b,passed,1,0.354,,

@@ -1,0 +1,92 @@
+[
+  {
+    "task_id": "62b45e135108cfac7f2109f4",
+    "function_name": "is_valid",
+    "test_type": "main",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/evaluation/test_task.py\", line 43, in <module>\n    if not d.is_valid(''):\n           ^^^^^^^^^^^^^^\n  File \"/evaluation/test_task.py\", line 17, in is_valid\n    raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nRuntimeError: RQ2_NEGATIVE_CONTROL\n"
+  },
+  {
+    "task_id": "62e60e49d76274f8a4026d25",
+    "function_name": "unit_of_work",
+    "test_type": "main",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/evaluation/test_task.py\", line 33, in <module>\n    @unit_of_work(timeout=100)\n     ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/evaluation/test_task.py\", line 28, in unit_of_work\n    raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nRuntimeError: RQ2_NEGATIVE_CONTROL\n"
+  },
+  {
+    "task_id": "62b87d24d292efb640a5566d",
+    "function_name": "plus_or_dot",
+    "test_type": "main",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/evaluation/test_task.py\", line 481, in <module>\n    output1 = plus_or_dot(input1)\n              ^^^^^^^^^^^^^^^^^^^\n  File \"/evaluation/test_task.py\", line 239, in plus_or_dot\n    raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nRuntimeError: RQ2_NEGATIVE_CONTROL\n"
+  },
+  {
+    "task_id": "62b86729b4d922cb0e688c2f",
+    "function_name": "base_config",
+    "test_type": "main",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/evaluation/test_task.py\", line 5, in <module>\n    ist1 = base_config('yh') == {'tls': {'enabled': False, 'cert': 'cert_path', 'key': 'key_path', 'client_ca': 'client_ca_path'}, 'authentication': {'allow_anonymous': True, 'strategy': {'keystone': {'enabled': False, 'endpoint': 'http://localhost'}, 'keycloak': {'enabled': False, 'endpoint': 'no_endpoint', 'realm': 'krake'}, 'static': {'enabled': True, 'name': 'yh'}}, 'cors_origin': 'http://example.com'}, 'authorization': 'always-allow', 'etcd': {'host': 'localhost', 'port': 2379, 'retry_transactions': 0}, 'docs': {'problem_base_url': 'http://example.com/problem'}, 'log': {}}\n           ^^^^^^^^^^^^^^^^^\n  File \"/evaluation/test_task.py\", line 2, in base_config\n    raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nRuntimeError: RQ2_NEGATIVE_CONTROL\n"
+  },
+  {
+    "task_id": "62b8b590eb7e40a82d2d1275",
+    "function_name": "_legacy_mergeOrderings",
+    "test_type": "main",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/evaluation/test_task.py\", line 422, in <module>\n    if _legacy_mergeOrderings(args) != target:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/evaluation/test_task.py\", line 62, in _legacy_mergeOrderings\n    raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nRuntimeError: RQ2_NEGATIVE_CONTROL\n"
+  },
+  {
+    "task_id": "62ece4982e6aefcf4aabbd63",
+    "function_name": "is_none_string",
+    "test_type": "pytest",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________________ test_is_none_string ______________________________\n\n    def test_is_none_string():\n        \"\"\"\n        Check the corretness of is_none_string\n        \"\"\"\n>       assert is_none_string('None') == True\n\ntest_task.py:8: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nval = 'None'\n\n    def is_none_string(val: any) -> bool:\n>       raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nE       RuntimeError: RQ2_NEGATIVE_CONTROL\n\ntest_task.py:2: RuntimeError\n=========================== short test summary info ============================\nFAILED test_task.py::test_is_none_string - RuntimeError: RQ2_NEGATIVE_CONTROL\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  {
+    "task_id": "62ece4982e6aefcf4aabbd62",
+    "function_name": "_replace_url_args",
+    "test_type": "pytest",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test__replace_url_args ____________________________\n\n    def test__replace_url_args():\n        \"\"\"\n        Check the corretness of _replace_url_args\n        \"\"\"\n>       assert _replace_url_args('http://localhost:8080/test/', {}) == 'http://localhost:8080/test/'\n\ntest_task.py:8: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nurl = 'http://localhost:8080/test/', url_args = {}\n\n    def _replace_url_args(url, url_args):\n>       raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nE       RuntimeError: RQ2_NEGATIVE_CONTROL\n\ntest_task.py:2: RuntimeError\n=========================== short test summary info ============================\nFAILED test_task.py::test__replace_url_args - RuntimeError: RQ2_NEGATIVE_CONTROL\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  {
+    "task_id": "62ece4982e6aefcf4aabbd61",
+    "function_name": "_dictsum",
+    "test_type": "pytest",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test__dictsum _________________________________\n\n    def test__dictsum():\n        \"\"\"\n        Check the corretness of _dictsum\n        \"\"\"\n>       assert _dictsum([{'a': 1, 'b': 2}, {'a': 5, 'b': 0}]) == {'a': 6, 'b': 2}\n\ntest_task.py:8: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ndicts = [{'a': 1, 'b': 2}, {'a': 5, 'b': 0}]\n\n    def _dictsum(dicts):\n>       raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nE       RuntimeError: RQ2_NEGATIVE_CONTROL\n\ntest_task.py:2: RuntimeError\n=========================== short test summary info ============================\nFAILED test_task.py::test__dictsum - RuntimeError: RQ2_NEGATIVE_CONTROL\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  {
+    "task_id": "62ece4982e6aefcf4aabbd69",
+    "function_name": "_replace_register",
+    "test_type": "pytest",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test__replace_register ____________________________\n\n    def test__replace_register():\n        \"\"\"\n        Check the corretness of _replace_register\n        \"\"\"\n>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}\n\ntest_task.py:8: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nflow_params = {'reg1': 1, 'reg2': 2, 'reg3': 3}, register_number = 1\nregister_value = 'reg1'\n\n    def _replace_register(flow_params, register_number, register_value):\n>       raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nE       RuntimeError: RQ2_NEGATIVE_CONTROL\n\ntest_task.py:2: RuntimeError\n=========================== short test summary info ============================\nFAILED test_task.py::test__replace_register - RuntimeError: RQ2_NEGATIVE_CONTROL\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  {
+    "task_id": "62ece4982e6aefcf4aabbd65",
+    "function_name": "parser_flags",
+    "test_type": "pytest",
+    "status": "detected",
+    "return_code": "1",
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_parser_flags _______________________________\n\n    def test_parser_flags():\n        \"\"\"\n        Check the corretness of parser_flags\n        \"\"\"\n>       assert parser_flags(argparse.ArgumentParser()) == '-h --help'\n\ntest_task.py:10: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nparser = ArgumentParser(prog='__main__.py', usage=None, description=None, formatter_class=<class 'argparse.HelpFormatter'>, conflict_handler='error', add_help=True)\n\n    def parser_flags(parser):\n>       raise RuntimeError('RQ2_NEGATIVE_CONTROL')\nE       RuntimeError: RQ2_NEGATIVE_CONTROL\n\ntest_task.py:4: RuntimeError\n=========================== short test summary info ============================\nFAILED test_task.py::test_parser_flags - RuntimeError: RQ2_NEGATIVE_CONTROL\n1 failed in 0.03s\n",
+    "stderr": ""
+  }
+]
