@@ -10,7 +10,7 @@ The main part of the work can be found in the data_analysis_GPT4 folder.
 
 ## Small GPT-OSS-120B Experiment
 
-What follows relates a small experiment with GPT-OSS-120B that was unfortunately limited due to technical and time constraints.
+What follows relates to a small experiment with GPT-OSS-120B that was unfortunately limited due to technical and time constraints.
 
 ## Dataset
 
