@@ -1,0 +1,175 @@
+﻿task_id,function_name,order_id,repetition,model,status,correct,execution_time,stdout,stderr
+62ece4982e6aefcf4aabbd6d,string_to_int,O1_original,3,openai/gpt-oss-120b,failed,0,0.538,"
+==================================== ERRORS ====================================
+________________________ ERROR collecting test_task.py _________________________
+test_task.py:1: in <module>
+    def string_to_int(string: str, alphabet: List[str]) -> int:
+E   NameError: name 'List' is not defined
+=========================== short test summary info ============================
+ERROR test_task.py - NameError: name 'List' is not defined
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.05s
+",
+62b8d22a48ba5a41d1c3f47e,setdefault,O1_original,1,openai/gpt-oss-120b,failed,0,0.272,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 174, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd63,is_none_string,O1_original,2,openai/gpt-oss-120b,passed,1,0.369,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd62,_replace_url_args,O1_original,1,openai/gpt-oss-120b,passed,1,0.363,".                                                                        [100%]
+1 passed in 0.01s
+",
+62e60e49d76274f8a4026d25,unit_of_work,O1_original,2,openai/gpt-oss-120b,failed,0,0.245,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 119, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b438b666fea644fe22cc72,parser_flags,O1_original,3,openai/gpt-oss-120b,failed,0,0.258,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 5, in <module>
+    sys.path.remove(os.path.join(os.getcwd(),'/home/travis/builds/repos/witten---borgmatic/borgmatic/commands'))
+ValueError: list.remove(x): x not in list
+"
+62b8a4a4755ee91dce50a3d2,_fromutc,O1_original,3,openai/gpt-oss-120b,failed,0,0.274,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 397, in <module>
+    from tz import tzlocal
+ModuleNotFoundError: No module named 'tz'
+"
+62b8a7b2755ee91dce50a4a7,default_tzinfo,O1_original,1,openai/gpt-oss-120b,failed,0,0.225,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 29, in <module>
+    def default_tzinfo(dt: datetime, tzinfo: Optional[datetime.tzinfo]) -> datetime:
+                                             ^^^^^^^^
+NameError: name 'Optional' is not defined
+"
+62e60723d76274f8a4026b75,round_half_to_even,O1_original,2,openai/gpt-oss-120b,passed,1,0.24,,
+62b45679d7d32e5b55cc83a9,parser_flags,O1_original,3,openai/gpt-oss-120b,failed,0,0.259,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 3, in <module>
+    import arguments
+ModuleNotFoundError: No module named 'arguments'
+"
+62ece4982e6aefcf4aabbd66,was_processed,O1_original,1,openai/gpt-oss-120b,failed,0,0.39,"F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_was_processed ______________________________
+
+    def test_was_processed():
+        """"""
+        Check the corretness of was_processed
+        """"""
+        assert was_processed(set(), ""A"", True) == False
+        assert was_processed(set(), ""A"", False) == False
+        assert was_processed(set(), ""A"", True) == False
+>       assert was_processed(set(""A""), ""A"", False) == True
+E       AssertionError: assert False == True
+E        +  where False = was_processed({'/evaluation/A', 'A'}, 'A', False)
+E        +    where {'/evaluation/A', 'A'} = set('A')
+
+test_task.py:53: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test_was_processed - AssertionError: assert False == True
+1 failed in 0.01s
+",
+62b87b099a0c4fa8b80b3538,is_fill_request_el,O1_original,3,openai/gpt-oss-120b,failed,0,0.266,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 100, in <module>
+    from lena.math.elements import Sum, DSum, Mean
+ModuleNotFoundError: No module named 'lena'
+"
+62e60e3bd76274f8a4026d1a,from_raw_values,O1_original,3,openai/gpt-oss-120b,failed,0,0.295,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 36, in <module>
+    from src.neo4j._meta import deprecated
+ModuleNotFoundError: No module named 'src'
+"
+62ece4982e6aefcf4aabbd61,_dictsum,O1_original,1,openai/gpt-oss-120b,passed,1,0.397,".                                                                        [100%]
+1 passed in 0.01s
+",
+62ece4982e6aefcf4aabbd65,parser_flags,O1_original,3,openai/gpt-oss-120b,passed,1,0.403,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b59feb7e40a82d2d1291,_getTargetClass,O1_original,2,openai/gpt-oss-120b,preparation_error,,0.021,,Ambiguous original function
+62ece4982e6aefcf4aabbd69,_replace_register,O1_original,3,openai/gpt-oss-120b,failed,0,0.412,"F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test__replace_register ____________________________
+
+    def test__replace_register():
+        """"""
+        Check the corretness of _replace_register
+        """"""
+>       assert _replace_register({'reg1': 1, 'reg2': 2, 'reg3': 3}, 1, 'reg1') == {'reg1': 1, 'reg2': 2, 'reg3': 3}
+E       AssertionError: assert {'reg2': 2, 'reg3': 3} == {'reg1': 1, '... 2, 'reg3': 3}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Right contains 1 more item:
+E         {'reg1': 1}
+E         Use -v to get more diff
+
+test_task.py:43: AssertionError
+=========================== short test summary info ============================
+FAILED test_task.py::test__replace_register - AssertionError: assert {'reg2':...
+1 failed in 0.02s
+",
+62b87d23d292efb640a55667,register_vcs_handler,O1_original,3,openai/gpt-oss-120b,failed,0,0.335,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 700, in <module>
+    res0(add_two(4,5))
+  File ""/evaluation/test_task.py"", line 71, in decorate
+    raise TypeError(f'The object being decorated must be callable, got {type(func).__name__}')
+TypeError: The object being decorated must be callable, got int
+"
+62ece4982e6aefcf4aabbd5f,paging,O1_original,2,openai/gpt-oss-120b,passed,1,0.413,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b559eb7e40a82d2d11f8,minimalBases,O1_original,3,openai/gpt-oss-120b,passed,1,0.284,,
+62e4fc3c85ea98643089041e,_inline_r_setup,O1_original,2,openai/gpt-oss-120b,failed,0,0.347,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 375, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b87af69a0c4fa8b80b351a,is_fill_compute_el,O1_original,3,openai/gpt-oss-120b,failed,0,0.242,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 98, in <module>
+    from lena.math.elements import Sum,DSum,Mean
+ModuleNotFoundError: No module named 'lena'
+"
+62b8d22948ba5a41d1c3f47c,get,O1_original,2,openai/gpt-oss-120b,failed,0,0.275,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 187, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62ece4982e6aefcf4aabbd6a,replace_dots,O1_original,2,openai/gpt-oss-120b,passed,1,0.397,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b8b590eb7e40a82d2d1275,_legacy_mergeOrderings,O1_original,1,openai/gpt-oss-120b,failed,0,0.279,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 695, in <module>
+    raise Exception(""Result not True!!!"")
+Exception: Result not True!!!
+"
+62b87af99a0c4fa8b80b3524,is_run_el,O1_original,3,openai/gpt-oss-120b,failed,0,0.259,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 103, in <module>
+    from lena.core.adapters import FillRequest
+ModuleNotFoundError: No module named 'lena'
+"
+62b86729b4d922cb0e688c2f,base_config,O1_original,2,openai/gpt-oss-120b,passed,1,0.241,,
+62b45e135108cfac7f2109f4,is_valid,O1_original,1,openai/gpt-oss-120b,passed,1,0.27,,
+62ece4982e6aefcf4aabbd68,int_to_string,O1_original,2,openai/gpt-oss-120b,failed,0,0.418,"
+==================================== ERRORS ====================================
+________________________ ERROR collecting test_task.py _________________________
+test_task.py:1: in <module>
+    def int_to_string(number: int, alphabet: List[str], padding: Optional[int]=None) -> str:
+E   NameError: name 'List' is not defined
+=========================== short test summary info ============================
+ERROR test_task.py - NameError: name 'List' is not defined
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.05s
+",
+62b45e165108cfac7f210a17,get_logical_path_map,O1_original,3,openai/gpt-oss-120b,failed,0,0.325,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 8, in <module>
+    from digest import digest_regex, normalized_digest
+ModuleNotFoundError: No module named 'digest'
+"
+62b463283879012d1948153d,match_pubdate,O1_original,2,openai/gpt-oss-120b,failed,0,0.283,,"Traceback (most recent call last):
+  File ""/evaluation/test_task.py"", line 10, in <module>
+    from packtools import validations
+ModuleNotFoundError: No module named 'packtools'
+"
+62ece4982e6aefcf4aabbd67,vertex3tuple,O1_original,3,openai/gpt-oss-120b,passed,1,0.392,".                                                                        [100%]
+1 passed in 0.01s
+",
+62b87d24d292efb640a5566d,plus_or_dot,O1_original,1,openai/gpt-oss-120b,passed,1,0.296,,
